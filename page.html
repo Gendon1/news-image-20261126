@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1024, height=1024">
+<title>THE WORLD IN ONE DAY — 26 November 2026</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1024px;height:1024px;margin:0;overflow:hidden;background:#f7f3ea;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a}
+h1,h2,h3,h4{font-family:Georgia,serif;font-weight:bold}
+a{color:inherit;text-decoration:none}
+.navy{background:#0f2a4a;color:#fff}
+.gold{color:#e8b64c}
+.red{color:#b3261e}
+.teal{color:#0e6b6b}
+.cream{background:#f7f3ea}
+hr.thin{border:0;border-top:1px solid #c9b896;margin:4px 0}
+hr.med{border:0;border-top:2px solid #c9b896;margin:6px 0}
+
+/* Masthead */
+.masthead{padding:8px 20px;text-align:center}
+.masthead h1{font-size:44px;line-height:1.1;letter-spacing:-0.5px}
+.masthead .date{font-size:20px;font-weight:bold;margin-top:2px}
+.masthead .tagline{font-size:12px;color:#d4c4a0;margin-top:4px;letter-spacing:0.3px}
+
+/* Lead Strip */
+.lead-strip{display:flex;gap:8px;padding:0 12px 8px}
+.lead-box{flex:1;background:#fff;border:1px solid #d8cfb8;padding:8px 10px;min-height:80px;display:flex;flex-direction:column;justify-content:space-between}
+.lead-box .kicker{font-size:10px;font-weight:bold;color:#b3261e;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:2px}
+.lead-box .region-label{font-size:10px;font-weight:bold;color:#666;text-transform:uppercase;margin-bottom:4px}
+.lead-box h2{font-size:15px;line-height:1.2;margin-bottom:4px}
+.lead-box .subline{font-size:10px;color:#555;line-height:1.2;font-family:Arial,sans-serif}
+
+/* Scene Panels */
+.scene-row{display:flex;gap:8px;padding:0 12px 6px;justify-content:center}
+.scene-panel{width:190px;height:78px;background:#fff;border:1px solid #d8cfb8;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.scene-panel svg{width:80px;height:52px}
+.scene-panel .caption{font-size:10px;font-weight:bold;color:#333;text-align:center;margin-top:2px;font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:0.3px}
+
+/* World Map */
+.map-strip{padding:0 12px 6px}
+.map-title{font-size:11px;font-weight:bold;color:#0f2a4a;margin-bottom:4px;text-align:center;text-transform:uppercase;letter-spacing:0.5px}
+.map-svg{width:100%;height:78px;background:#dcebf2;border:1px solid #c9b896;border-radius:4px;display:block}
+.map-svg .land{fill:#bcd8d2}
+.map-svg .dot{fill:#b3261e}
+.map-svg .dot-num{font-size:9px;fill:#fff;font-family:Arial,sans-serif;text-anchor:middle;dominant-baseline:central;font-weight:bold}
+
+/* Stories Grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 12px 6px}
+.region-block{background:#fff;border:1px solid #d8cfb8;display:flex;flex-direction:column;padding:7px 9px;min-height:0}
+.region-header{font-size:11px;font-weight:bold;color:#fff;padding:3px 7px;margin:-7px -9px 6px;text-transform:uppercase;letter-spacing:0.3px;display:flex;justify-content:space-between;align-items:center;height:20px}
+.region-header .count{font-size:10px;opacity:0.9}
+.story{margin-bottom:5px;min-height:0}
+.story:last-child{margin-bottom:0}
+.story h3{font-size:11px;line-height:1.15;margin-bottom:1px}
+.story .subline{font-size:8.5px;color:#666;line-height:1.1;font-family:Arial,sans-serif}
+.pointer{font-size:9px;color:#b3261e;font-style:italic;margin-top:3px;font-family:Arial,sans-serif}
+
+/* Timeline */
+.timeline{display:flex;gap:6px;padding:0 12px 6px;background:#fff;border:1px solid #d8cfb8;border-radius:4px;height:48px}
+.timeline-title{font-size:10px;font-weight:bold;color:#0f2a4a;margin-bottom:2px;text-align:center;text-transform:uppercase;letter-spacing:0.5px;padding-top:4px;white-space:nowrap;flex-basis:92px}
+.timeline-inner{display:flex;gap:6px;width:100%;height:28px}
+.daypart{flex:1;background:#faf8f3;border-left:1px solid #e8e0d0;padding:0 8px;display:flex;flex-direction:column;justify-content:center}
+.daypart:first-child{border-left:none}
+.daypart .label{font-size:9px;font-weight:bold;color:#0f2a4a;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:1px}
+.daypart .text{font-size:9px;color:#444;line-height:1.2}
+
+/* Footer */
+.footer{background:#0f2a4a;color:#fff;padding:6px 20px;text-align:center;font-size:11px;line-height:1.4}
+.footer .sources{color:#c9b896;margin-top:1px;font-size:11px}
+
+/* Region header colors */
+.na .region-header{background:#b3261e}
+.sa .region-header{background:#7a4a12}
+.eu .region-header{background:#0f2a4a}
+.me .region-header{background:#6b3a6e}
+.af .region-header{background:#8a6d00}
+.sas .region-header{background:#0e6b6b}
+.ea .region-header{background:#27408b}
+.sea .region-header{background:#2e7d32}
+.oc .region-header{background:#006064}
+</style>
+</head>
+<body>
+<div class="masthead navy">
+<h1>THE WORLD IN ONE DAY</h1>
+<div class="date gold">Thursday 26 November 2026</div>
+<hr class="thin">
+<div class="tagline">36 stories from 9 regions — one day, one front page</div>
+</div>
+
+<div class="lead-strip">
+<div class="lead-box">
+<div class="kicker">LEAD</div>
+<div class="region-label">NORTH AMERICA</div>
+<h2>Nor'easter batters East Coast; 400,000 lose power on Thanksgiving</h2>
+<div class="subline">Thanksgiving storm; Virginia alone 150,000 out</div>
+</div>
+<div class="lead-box">
+<div class="region-label">NORTH AMERICA</div>
+<h2>Macy's 100th Thanksgiving parade postponed to Saturday</h2>
+<div class="subline">Nor'easter forces the centenary parade to Saturday</div>
+</div>
+</div>
+
+<div class="scene-row">
+<div class="scene-panel" style="background:#fff8f0">
+<svg viewBox="0 0 80 52"><circle cx="40" cy="22" r="18" fill="#b3261e"/><rect x="27" y="4" width="26" height="5" fill="#e8b64c"/><g stroke="#5c2d1e" stroke-width="1.2" fill="none"><path d="M30 22 Q26 14 22 8"/><path d="M50 22 Q54 14 58 8"/></g><rect x="34" y="40" width="12" height="4" fill="#8b5a2b"/><rect x="18" y="44" width="44" height="2" fill="#333"/></svg>
+<div class="caption">PARADE</div>
+</div>
+<div class="scene-panel" style="background:#fdf0f0">
+<svg viewBox="0 0 80 52"><g><rect x="18" y="18" width="10" height="22" fill="#f5f0e8" stroke="#c9b896" stroke-width="0.5"/><path d="M23 18 Q21 14 23 12 Q25 14 23 18" fill="#e8b64c"/><rect x="35" y="18" width="10" height="22" fill="#f5f0e8" stroke="#c9b896" stroke-width="0.5"/><path d="M40 18 Q38 14 40 12 Q42 14 40 18" fill="#e8b64c"/><rect x="52" y="18" width="10" height="22" fill="#f5f0e8" stroke="#c9b896" stroke-width="0.5"/><path d="M57 18 Q55 14 57 12 Q59 14 57 18" fill="#e8b64c"/></g><rect x="14" y="40" width="52" height="2" fill="#333"/></svg>
+<div class="caption">MUMBAI 26/11</div>
+</div>
+<div class="scene-panel" style="background:#f0f5f0">
+<svg viewBox="0 0 80 52"><rect x="10" y="10" width="60" height="34" fill="none" stroke="#333" stroke-width="0.5"/><g fill="#e8b64c"><rect x="10" y="10" width="7" height="7"/><rect x="22" y="10" width="7" height="7"/><rect x="34" y="10" width="7" height="7"/><rect x="46" y="10" width="7" height="7"/><rect x="16" y="17" width="7" height="7"/><rect x="28" y="17" width="7" height="7"/><rect x="40" y="17" width="7" height="7"/><rect x="52" y="17" width="7" height="7"/><rect x="10" y="24" width="7" height="7"/><rect x="22" y="24" width="7" height="7"/><rect x="34" y="24" width="7" height="7"/><rect x="46" y="24" width="7" height="7"/><rect x="16" y="31" width="7" height="7"/><rect x="28" y="31" width="7" height="7"/><rect x="40" y="31" width="7" height="7"/><rect x="52" y="31" width="7" height="7"/></g><g fill="#333"><circle cx="27" cy="38" r="5"/><path d="M27 33 L27 26" stroke="#333" stroke-width="2"/><circle cx="53" cy="41" r="3"/></g></svg>
+<div class="caption">CHESS</div>
+</div>
+<div class="scene-panel" style="background:#eef3f8">
+<svg viewBox="0 0 80 52"><circle cx="40" cy="26" r="20" fill="#0f2a4a"/><g fill="#e8b64c"><polygon points="40,8 42,14 48,14 43,18 45,24 40,20 35,24 37,18 32,14 38,14"/><polygon points="40,18 41,22 45,22 42,25 43,29 40,26 37,29 38,25 35,22 39,22"/></g></svg>
+<div class="caption">EU SUMMIT</div>
+</div>
+<div class="scene-panel" style="background:#f8f0f0">
+<svg viewBox="0 0 80 52"><g fill="#333"><path d="M12 42 L14 22 L20 20 L24 27 L30 17 L36 24 L42 14 L48 27 L54 20 L60 32 L68 42 Z"/><rect x="17" y="30" width="7" height="12"/><rect x="27" y="32" width="6" height="10"/><rect x="37" y="27" width="8" height="15"/><rect x="47" y="30" width="7" height="12"/><rect x="57" y="34" width="6" height="8"/></g><polygon points="40,6 45,16 35,16" fill="#b3261e"/><rect x="38" y="16" width="4" height="7" fill="#b3261e"/></svg>
+<div class="caption">KYIV</div>
+</div>
+</div>
+
+<div class="map-strip">
+<div class="map-title">THE DAY ON THE MAP</div>
+<svg class="map-svg" viewBox="0 0 1000 78" preserveAspectRatio="none">
+<rect width="1000" height="78" fill="#dcebf2"/>
+<!-- Continents: NA, SA, EU, AF, ME, SAS, EA, SEA, OC -->
+<path class="land" d="M30,8 Q70,4 110,12 Q140,6 170,18 Q185,10 200,22 Q190,35 175,42 Q140,44 110,38 Q70,40 40,30 Q20,22 30,8 Z"/>
+<path class="land" d="M70,42 Q100,38 130,48 Q150,55 140,65 Q120,72 90,68 Q70,62 70,42 Z"/>
+<path class="land" d="M280,8 Q320,4 360,12 Q380,8 395,20 Q385,30 365,38 Q340,34 315,30 Q300,20 280,8 Z"/>
+<path class="land" d="M320,38 Q360,35 400,38 Q410,45 395,52 Q370,54 340,50 Q315,42 320,38 Z"/>
+<path class="land" d="M380,38 Q420,35 455,38 Q465,44 450,49 Q420,50 390,46 Q375,40 380,38 Z"/>
+<path class="land" d="M480,18 Q520,15 560,22 Q580,18 600,28 Q590,40 570,46 Q540,42 510,38 Q490,30 480,18 Z"/>
+<path class="land" d="M560,48 Q600,45 640,52 Q650,58 635,64 Q600,60 570,54 Q550,50 560,48 Z"/>
+<path class="land" d="M660,12 Q700,10 740,18 Q750,25 735,32 Q710,30 680,26 Q660,20 660,12 Z"/>
+<path class="land" d="M700,55 Q740,52 780,58 Q790,64 775,69 Q740,66 710,62 Q690,58 700,55 Z"/>
+<path class="land" d="M850,58 Q890,55 930,58 Q940,64 925,69 Q880,66 860,62 Q840,60 850,58 Z"/>
+
+<!-- Red dots for 9 regions: 1 NA, 2 SA, 3 EU, 4 ME, 5 AF, 6 SAS, 7 EA, 8 SEA, 9 OC -->
+<!-- 1 North America -->
+<circle class="dot" cx="100" cy="20" r="5"/><text class="dot-num" x="100" y="21">1</text>
+<!-- 2 South America -->
+<circle class="dot" cx="110" cy="58" r="5"/><text class="dot-num" x="110" y="59">2</text>
+<!-- 3 Europe -->
+<circle class="dot" cx="350" cy="22" r="5"/><text class="dot-num" x="350" y="23">3</text>
+<!-- 4 Middle East -->
+<circle class="dot" cx="430" cy="44" r="5"/><text class="dot-num" x="430" y="45">4</text>
+<!-- 5 Africa -->
+<circle class="dot" cx="370" cy="48" r="5"/><text class="dot-num" x="370" y="49">5</text>
+<!-- 6 South Asia -->
+<circle class="dot" cx="540" cy="32" r="5"/><text class="dot-num" x="540" y="33">6</text>
+<!-- 7 East Asia -->
+<circle class="dot" cx="700" cy="20" r="5"/><text class="dot-num" x="700" y="21">7</text>
+<!-- 8 Southeast Asia -->
+<circle class="dot" cx="620" cy="56" r="5"/><text class="dot-num" x="620" y="57">8</text>
+<!-- 9 Oceania -->
+<circle class="dot" cx="890" cy="62" r="5"/><text class="dot-num" x="890" y="63">9</text>
+</svg>
+</div>
+
+<div class="grid">
+<!-- NORTH AMERICA (1 story + pointer) -->
+<div class="region-block na">
+<div class="region-header">NORTH AMERICA <span class="count">1 story</span></div>
+<div class="story">
+<h3>Judge blocks FCC review of ABC licences in free-speech win</h3>
+<div class="subline">Court halts licence review; free-speech ruling</div>
+</div>
+<div class="pointer">Lead stories above: storm and parade</div>
+</div>
+
+<!-- SOUTH AMERICA (2 stories) -->
+<div class="region-block sa">
+<div class="region-header">SOUTH AMERICA <span class="count">2 stories</span></div>
+<div class="story">
+<h3>Brazil minister to meet Lula on new fiscal measures</h3>
+<div class="subline">Finance minister to meet Lula on Thursday</div>
+</div>
+<div class="story">
+<h3>Lula sounds out Bradesco chief for finance ministry</h3>
+<div class="subline">Bradesco chairman sounded out, sources say</div>
+</div>
+</div>
+
+<!-- EUROPE (7 stories) -->
+<div class="region-block eu">
+<div class="region-header">EUROPE <span class="count">7 stories</span></div>
+<div class="story">
+<h3>EU leaders clash over €45bn Ukraine loan and budget</h3>
+</div>
+<div class="story">
+<h3>Russian missiles hit Kyiv mall; seven wounded</h3>
+</div>
+<div class="story">
+<h3>US approves $622m F-16 package for Ukraine</h3>
+</div>
+<div class="story">
+<h3>World chess title: Gukesh faces Sindarov in Game 3</h3>
+</div>
+<div class="story">
+<h3>London Tube strike begins at midday in four-day-week row</h3>
+</div>
+<div class="story">
+<h3>Eurostar cancels trains as French union strikes</h3>
+</div>
+<div class="story">
+<h3>France, Germany split over 'buy European' arms rule</h3>
+</div>
+</div>
+
+<!-- MIDDLE EAST (4 stories) -->
+<div class="region-block me">
+<div class="region-header">MIDDLE EAST <span class="count">4 stories</span></div>
+<div class="story">
+<h3>Israeli strikes kill eight in Gaza overnight</h3>
+<div class="subline">Three overnight strikes into Thursday</div>
+</div>
+<div class="story">
+<h3>Tanker reports explosion west of Dubai</h3>
+<div class="subline">Blast 93 km west of Dubai; crew safe, no damage</div>
+</div>
+<div class="story">
+<h3>Strikes reported in Houthi-held Sanaa</h3>
+<div class="subline">Overnight strikes reported in the Yemeni capital</div>
+</div>
+<div class="story">
+<h3>FlyDubai resumes Israel-Dubai ticket sales</h3>
+<div class="subline">Ticket sales resume after October pilot incident</div>
+</div>
+</div>
+
+<!-- AFRICA (3 stories) -->
+<div class="region-block af">
+<div class="region-header">AFRICA <span class="count">3 stories</span></div>
+<div class="story">
+<h3>Cairo tanker driver detained after fire kills 31</h3>
+<div class="subline">Driver held 26 Nov; he admitted driving 110 km/h</div>
+</div>
+<div class="story">
+<h3>Lagos bus fire kills six, injures 12</h3>
+<div class="subline">Bus fire on Lagos-Badagry Expressway, Thursday</div>
+</div>
+<div class="story">
+<h3>Kenya court voids seven Ruto state departments</h3>
+<div class="subline">High Court rules seven departments unconstitutional</div>
+</div>
+</div>
+
+<!-- SOUTH ASIA (3 stories) -->
+<div class="region-block sas">
+<div class="region-header">SOUTH ASIA <span class="count">3 stories</span></div>
+<div class="story">
+<h3>Mumbai on high alert for 18th 26/11 anniversary</h3>
+<div class="subline">Security at Taj, Gateway of India; 166 died in 2008</div>
+</div>
+<div class="story">
+<h3>Bangladesh seeks Rohingya return in 18 months</h3>
+<div class="subline">Dhaka seeks returns after UN genocide verdict</div>
+</div>
+<div class="story">
+<h3>Sri Lanka loan apps trap borrowers, report finds</h3>
+<div class="subline">Report finds loan apps trapping borrowers in debt</div>
+</div>
+</div>
+
+<!-- EAST ASIA (4 stories) -->
+<div class="region-block ea">
+<div class="region-header">EAST ASIA <span class="count">4 stories</span></div>
+<div class="story">
+<h3>ASEAN+3 launch talks on cross-border payments</h3>
+<div class="subline">China, Japan, Korea and ASEAN agree talks in Kyoto</div>
+</div>
+<div class="story">
+<h3>Asia counts cost as US tariffs hit 14 nations</h3>
+<div class="subline">Explainer on talks status; rates up to 35%</div>
+</div>
+<div class="story">
+<h3>Japan protests new US tariff rate as 'regrettable'</h3>
+<div class="subline">Tokyo rejects overcapacity claim; rate 15%</div>
+</div>
+<div class="story">
+<h3>BOJ hawk hints at December rate hike</h3>
+<div class="subline">Tamura backs a December rise; neutral rate near 2%</div>
+</div>
+</div>
+
+<!-- SOUTHEAST ASIA (3 stories) -->
+<div class="region-block sea">
+<div class="region-header">SOUTHEAST ASIA <span class="count">3 stories</span></div>
+<div class="story">
+<h3>Nvidia halts AI server shipments to four Asian states</h3>
+<div class="subline">Dell and Supermicro halt shipments to four states</div>
+</div>
+<div class="story">
+<h3>CPTPP, ASEAN, EU trade chiefs meet in Hanoi</h3>
+<div class="subline">Trade chiefs meet as US fires new tariff salvo</div>
+</div>
+<div class="story">
+<h3>Myanmar defies UN genocide verdict</h3>
+<div class="subline">Naypyidaw rejects ICJ ruling, state media say</div>
+</div>
+</div>
+
+<!-- OCEANIA (7 stories) -->
+<div class="region-block oc">
+<div class="region-header">OCEANIA <span class="count">7 stories</span></div>
+<div class="story">
+<h3>Flight Centre hit by mass cyber breach</h3>
+</div>
+<div class="story">
+<h3>3.3 tonnes of meth seized on Pacific 'mothership'</h3>
+</div>
+<div class="story">
+<h3>NSW train strike suspended at eleventh hour</h3>
+</div>
+<div class="story">
+<h3>Gas reservation scheme passes parliament</h3>
+</div>
+<div class="story">
+<h3>Sydney buyers lose $24m in deposits</h3>
+</div>
+<div class="story">
+<h3>Aged-care co-payments 'should be reviewed'</h3>
+</div>
+<div class="story">
+<h3>Australian parliament rises for the year</h3>
+</div>
+</div>
+</div>
+
+<div class="timeline navy">
+<div class="timeline-title">THROUGH THE DAY</div>
+<div class="timeline-inner">
+<div class="daypart">
+<div class="label">OVERNIGHT</div>
+<div class="text">Strikes in Gaza and Sanaa; Kyiv hit by missiles</div>
+</div>
+<div class="daypart">
+<div class="label">MORNING</div>
+<div class="text">Tube strike begins in London; NSW strike suspended</div>
+</div>
+<div class="daypart">
+<div class="label">MIDDAY</div>
+<div class="text">EU leaders meet in Brussels; Mumbai marks 26/11</div>
+</div>
+<div class="daypart">
+<div class="label">AFTERNOON</div>
+<div class="text">Nvidia halts AI shipments; trade chiefs meet in Hanoi</div>
+</div>
+<div class="daypart">
+<div class="label">EVENING</div>
+<div class="text">Thanksgiving storm peaks; 400,000 without power</div>
+</div>
+</div>
+</div>
+
+<div class="footer navy">
+All 36 stories first reported 26 November 2026 — checked against sources dated 26 Nov 2026
+<div class="sources">Sources: Reuters · AP · The Guardian · The Times · WSJ · Fox Weather · ABC News Australia · ChessBase · Bloomberg Law · CNBC TV18</div>
+</div>
+</body>
+</html>
